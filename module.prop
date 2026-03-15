@@ -1,0 +1,7 @@
+id=ucr_redirector
+name=Universal UVC Camera Redirector
+version=v1.0.0
+versionCode=100
+author=AndroidAgent
+description=Forces USB UVC camera as the primary system camera on Pixel 8a.
+zygisk=true
